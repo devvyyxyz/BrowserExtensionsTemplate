@@ -1,0 +1,15 @@
+{
+  "name": "firefox-extension-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A minimal Firefox WebExtension template (MV3)",
+  "scripts": {
+    "start": "web-ext run --source-dir .",
+    "build": "web-ext build --source-dir . --overwrite-dest --artifacts-dir dist",
+    "lint": "web-ext lint",
+    "generate-icons": "bash scripts/generate-icons.sh"
+  },
+  "devDependencies": {
+    "web-ext": "^7.12.0"
+  }
+}

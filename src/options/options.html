@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Extension Options</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Roboto, sans-serif; margin: 16px; }
+      label { display:block; margin-bottom:8px }
+      input[type="color"] { width:48px; height:32px; padding:0; border:0 }
+    </style>
+  </head>
+  <body>
+    <h2>Options</h2>
+    <label>
+      Pick a color:
+      <input id="colorInput" type="color" />
+    </label>
+    <div style="margin-top:8px">
+      <button id="save">Save</button>
+      <span id="status" style="margin-left:8px"></span>
+    </div>
+    <script src="options.js"></script>
+  </body>
+</html>
